@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏎️ Top-Down Racing Game
 
 A local two-player **2D top-down racing game** built with **Java** and **JavaFX** as the final project for the *Programming II* course (Object-Oriented Programming).
@@ -92,3 +93,7 @@ The game logic (`model` and `game`) is completely separated from the JavaFX draw
 ## 📄 License
 
 This project was created for educational purposes as part of the Programming II course at Alexandria National University.
+=======
+# RacingGame
+A local 2-player top-down racing game in Java &amp; JavaFX. Pick a vehicle, race on a shared keyboard, pass checkpoints in order, dodge obstacles and oil, and grab boosts to win. Built with OOP principles for Programming II.
+>>>>>>> fd328296baa8bf0db57daaee0385cbb84cab9e58
